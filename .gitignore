@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Local auth profiles (contains tokens)
+scripts/codex_profiles/profiles/profile_*/
+
+# Runtime artifacts
+scripts/codex_profiles/.snapshots/
+scripts/codex_profiles/.current_profile
+scripts/codex_profiles/.watcher_lock
+
+# Optional local logs
+*.log
+
